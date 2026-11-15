@@ -18,7 +18,7 @@
 Задайте `daily_budget_usd`, `max_orders`, общий потолок в «Оповещениях», и пользуйтесь стоп-краном. Начинайте с малого.
 
 **Безопасно ли вводить ключи?**
-Секреты хранятся только локально в `~/clore/.env` (права 600) и наружу не отправляются. Панель открыта в сеть только с паролем.
+Секреты хранятся только локально в `~/clore/.env` (права 600) и наружу не отправляются. Панель открыта в сеть только с паролем. Код агента на серверах обновляется только с валидной подписью владельца (RSA, fail-closed) — подменить обновление по сети нельзя.
 
 **Как обновиться?** Той же командой установки. Как удалить? `... | sudo bash -s uninstall`.
 
@@ -40,6 +40,6 @@ Cooling (node_cooling) no longer limits the owner — your own mining runs at fu
 Set `daily_budget_usd`, `max_orders`, a global cap under *Alerts*, and use the kill-switch. Start small.
 
 **Is entering keys safe?**
-Secrets are stored only locally in `~/clore/.env` (mode 600) and never sent out. The panel is exposed to the network only with a password.
+Secrets are stored only locally in `~/clore/.env` (mode 600) and never sent out. The panel is exposed to the network only with a password. The agent code on your servers updates only with a valid owner signature (RSA, fail-closed) — a man-in-the-middle can't swap in a tampered update.
 
 **How to update?** The same install command. How to remove? `... | sudo bash -s uninstall`.
