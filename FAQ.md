@@ -20,7 +20,7 @@
 **Безопасно ли вводить ключи?**
 Секреты хранятся только локально в `~/clore/.env` (права 600) и наружу не отправляются. Панель открыта в сеть только с паролем. Код агента на серверах обновляется только с валидной подписью владельца (RSA, fail-closed) — подменить обновление по сети нельзя.
 
-**Как обновиться?** Той же командой установки. Как удалить? `... | sudo bash -s uninstall`.
+**Как обновиться?** Панель сама замечает новую версию на GitHub и показывает вверху плашку «Доступно обновление» с кнопкой: в приложении она открывает терминал с командой установки (введёте пароль root), в веб-версии — показывает команду для копипаста. Либо вручную — той же командой установки. Как удалить? `... | sudo bash -s uninstall`.
 
 ---
 
@@ -42,4 +42,4 @@ Set `daily_budget_usd`, `max_orders`, a global cap under *Alerts*, and use the k
 **Is entering keys safe?**
 Secrets are stored only locally in `~/clore/.env` (mode 600) and never sent out. The panel is exposed to the network only with a password. The agent code on your servers updates only with a valid owner signature (RSA, fail-closed) — a man-in-the-middle can't swap in a tampered update.
 
-**How to update?** The same install command. How to remove? `... | sudo bash -s uninstall`.
+**How to update?** The panel notices a new version on GitHub and shows an "Update available" banner at the top with a button: in the app it opens a terminal with the install command (you enter the root password), on the web it shows the command to copy. Or manually — the same install command. How to remove? `... | sudo bash -s uninstall`.
