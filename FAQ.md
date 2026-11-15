@@ -9,7 +9,7 @@
 Чаще всего прибыльных вариантов сейчас нет (майнить дешевле аренды), либо упёрлись в `daily_budget_usd` / `max_orders`, либо спот занят бот-снайперами. Это нормально — деньги не тратятся зря.
 
 **Доход в панели не совпадает с кабинетом Kryptex.**
-Для аккаунтов `krx…` Kryptex не отдаёт баланс по API, поэтому доход считается по хешрейту (оценка). Реальные выплаты — в кабинете kryptex.com.
+Для аккаунтов `krx…` Kryptex не отдаёт баланс по публичному API, поэтому по умолчанию доход считается по хешрейту (оценка). Чтобы видеть **реальный баланс** и менять настройки майнера из панели — нажмите «Войти в Kryptex» на вкладке Майнинг (в приложении): вы логинитесь на kryptex.com сами, панель заберёт cookie сессии из своего окна (пароль она не видит, cookie хранится локально и уходит только на kryptex.com). Сессия со временем протухает — тогда войдите заново.
 
 **Мой майнинг на своём сервере режется по частоте.**
 Охлаждение (node_cooling) больше не лимитирует владельца — свой майнинг идёт на полном клоке (в пределах железа). Режется только майнинг **арендатора** (анти-майнер).
@@ -31,7 +31,7 @@
 Usually there are no profitable options right now (mining is cheaper than renting), or you've hit `daily_budget_usd` / `max_orders`, or the spot market is taken by sniper bots. This is normal — no money is wasted.
 
 **Panel income doesn't match my Kryptex dashboard.**
-For `krx…` accounts Kryptex doesn't expose the balance via API, so income is estimated from hashrate. Real payouts are on kryptex.com.
+For `krx…` accounts Kryptex doesn't expose the balance via the public API, so by default income is estimated from hashrate. To see the **real balance** and edit miner settings from the panel, click "Sign in to Kryptex" on the Mining tab (in the app): you log into kryptex.com yourself, and the panel grabs the session cookie from its own window (it never sees your password; the cookie stays local and only goes to kryptex.com). The session expires over time — just sign in again.
 
 **My own-server mining is clock-limited.**
 Cooling (node_cooling) no longer limits the owner — your own mining runs at full clock (within hardware limits). Only a **renter's** mining is throttled (anti-miner).
