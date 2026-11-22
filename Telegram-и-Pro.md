@@ -9,7 +9,7 @@
 Панель присылает в ваш Telegram уведомления (аренда началась/закончилась, сервер упал, перегрев) и коды входа и подтверждения опасных действий.
 Подключение: «Настройки → Аккаунты и ключи → Telegram» (токен от @BotFather, Chat ID от @userinfobot), затем «Отправить тест».
 
-### Claude-помощник в Telegram
+### Claude-помощник в Telegram 🅿️
 Пишите боту обычным языком — помощник ответит по данным панели: серверы, аренды (в том числе факт за последний час), арбитраж, деньги (своё железо, арбитраж и баланс Clore — раздельно), события.
 - **Действия — только с вашего согласия.** Если помощник считает, что аренду стоит отменить или сменить режим арбитража, он присылает предложение с кнопками «✅ Выполнить / ❌ Отклонить». Без вашей кнопки ничего не меняется.
 - **Команды:** `/new` — начать новый диалог, `/usage` — расход токенов.
@@ -23,11 +23,14 @@
 Состояние и расход видны там же. У Telegram-бота может быть только один читатель: если панель пишет «бота читает другая программа (409)», выключите другую программу с тем же токеном.
 
 ### Pro и оплата
-Pro-функции (арбитраж, обучение, авто-автоцена, мультивалютный майнинг, аналитика) оформляются через **[GitHub Sponsors](https://github.com/sponsors/dotradepro)**.
+Pro-функции: арбитраж, обучение на результатах, Claude-помощник в Telegram, авто-режим автоцены, мультивалютный майнинг, рыночная аналитика.
 
-1. Оформите подписку (или разовую покупку) у @dotradepro на GitHub Sponsors.
-2. В панели: **Настройки → Аккаунты и ключи → Лицензия → «Войти через GitHub»**.
-3. Pro включится автоматически, пока активна подписка. Отписались — панель вернётся на Free (данные и настройки сохраняются).
+**Покупка прямо в панели (PayPal):** «Настройки → Аккаунты и ключи → Лицензия → Купить Pro».
+- **$49 — навсегда** (разовый платёж) или **$5 в месяц** (подписка).
+- Можно банковской картой без аккаунта PayPal.
+- После оплаты Pro включается сам, ключ вводить не нужно. Подписка продлевается, пока активна в PayPal; отменить — в кабинете PayPal, тогда панель вернётся на Free (данные и настройки сохраняются). При возврате платежа Pro отключается.
+
+**Через GitHub Sponsors:** спонсорство **[github.com/sponsors/dotradepro](https://github.com/sponsors/dotradepro)** от **$5 в месяц** или от **$49 разово** тоже даёт Pro — в карточке «Лицензия» нажмите «Войти через GitHub». Меньшие суммы — поддержка всех проектов автора без Pro.
 
 Запасной способ — вставить ключ лицензии вручную в той же карточке.
 
@@ -43,7 +46,7 @@ Pro-функции (арбитраж, обучение, авто-автоцен�
 The panel sends notifications to your Telegram (rental started/ended, server down, overheating) plus sign-in codes and confirmation codes for dangerous actions.
 Setup: *Settings → Accounts & keys → Telegram* (token from @BotFather, Chat ID from @userinfobot), then “Send test”.
 
-### Claude assistant in Telegram
+### Claude assistant in Telegram 🅿️
 Message the bot in plain language — the assistant answers from the panel's data: servers, rentals (including the last hour's actuals), arbitrage, money (own hardware, arbitrage and the Clore balance — separately), events.
 - **Actions only with your consent.** If the assistant thinks a rental should be cancelled or the arbitrage mode changed, it sends a proposal with “✅ Run / ❌ Decline” buttons. Nothing changes without your press.
 - **Commands:** `/new` — start a new conversation, `/usage` — token usage.
@@ -57,11 +60,14 @@ Message the bot in plain language — the assistant answers from the panel's dat
 Status and usage are shown there too. A Telegram bot can have only one reader: if the panel says “another program is reading the bot (409)”, turn off the other program using the same token.
 
 ### Pro and payment
-Pro features (arbitrage, learning, automatic pricing, multi-coin mining, analytics) are handled via **[GitHub Sponsors](https://github.com/sponsors/dotradepro)**.
+Pro features: arbitrage, learning from results, the Claude assistant in Telegram, automatic pricing, multi-coin mining, market analytics.
 
-1. Sponsor @dotradepro on GitHub Sponsors (subscription or one-time).
-2. In the panel: **Settings → Accounts & keys → License → “Sign in with GitHub”**.
-3. Pro unlocks automatically while the sponsorship is active. Cancel → back to Free (data and settings are kept).
+**Buy right in the panel (PayPal):** *Settings → Accounts & keys → License → Buy Pro*.
+- **$49 — lifetime** (one-time) or **$5 a month** (subscription).
+- A bank card works without a PayPal account.
+- Pro turns on by itself after payment — no key to enter. The subscription renews while active in PayPal; cancel it in your PayPal account and the panel returns to Free (data and settings are kept). A refunded payment disables Pro.
+
+**Via GitHub Sponsors:** sponsoring **[github.com/sponsors/dotradepro](https://github.com/sponsors/dotradepro)** at **$5+/month** or **$49+ one-time** also unlocks Pro — click “Sign in with GitHub” in the License card. Smaller amounts support all of the author's projects, without Pro.
 
 A fallback is to paste a license key manually in the same card.
 
