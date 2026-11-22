@@ -30,7 +30,7 @@ Pro-функции: арбитраж, обучение на результата
 - Можно банковской картой без аккаунта PayPal.
 - После оплаты Pro включается сам, ключ вводить не нужно. Подписка продлевается, пока активна в PayPal; отменить — в кабинете PayPal, тогда панель вернётся на Free (данные и настройки сохраняются). При возврате платежа Pro отключается.
 
-**Через GitHub Sponsors:** спонсорство **[github.com/sponsors/dotradepro](https://github.com/sponsors/dotradepro)** от **$5 в месяц** или от **$49 разово** тоже даёт Pro — в карточке «Лицензия» нажмите «Войти через GitHub». Меньшие суммы — поддержка всех проектов автора без Pro.
+**Поддержка:** [GitHub Sponsors](https://github.com/sponsors/dotradepro) — поддержать все проекты автора. Это не покупка: Pro там не продаётся и не включается.
 
 Запасной способ — вставить ключ лицензии вручную в той же карточке.
 
@@ -67,7 +67,7 @@ Pro features: arbitrage, learning from results, the Claude assistant in Telegram
 - A bank card works without a PayPal account.
 - Pro turns on by itself after payment — no key to enter. The subscription renews while active in PayPal; cancel it in your PayPal account and the panel returns to Free (data and settings are kept). A refunded payment disables Pro.
 
-**Via GitHub Sponsors:** sponsoring **[github.com/sponsors/dotradepro](https://github.com/sponsors/dotradepro)** at **$5+/month** or **$49+ one-time** also unlocks Pro — click “Sign in with GitHub” in the License card. Smaller amounts support all of the author's projects, without Pro.
+**Support:** [GitHub Sponsors](https://github.com/sponsors/dotradepro) — support all of the author's projects. It's not a purchase: Pro isn't sold or unlocked there.
 
 A fallback is to paste a license key manually in the same card.
 

@@ -11,4 +11,4 @@
 - [❓ FAQ](FAQ)
 
 ---
-[❤ Sponsor / Pro](https://github.com/sponsors/dotradepro)
+[❤ Поддержать / Support](https://github.com/sponsors/dotradepro)
