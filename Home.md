@@ -19,7 +19,7 @@ Clore Panel помогает зарабатывать на видеокарта�
 - **[Интерфейс](Интерфейс)** — что на каждой вкладке (со скриншотами).
 - **[Автоцена](Автоцена)** — как панель ставит цену серверов.
 - **[Арбитраж](Арбитраж)** — аренда чужих GPU под майнинг.
-- **[Telegram и Pro](Telegram-и-Pro)** — уведомления, Claude-помощник, подписка, вход через GitHub.
+- **[Telegram и Pro](Telegram-и-Pro)** — уведомления, Claude-помощник, покупка Pro.
 - **[FAQ](FAQ)** — частые вопросы.
 
 > ⚠️ Панель тратит ваш реальный баланс (аренды, тесты) автономно, в заданных вами лимитах. Начинайте с малых сумм.
@@ -39,7 +39,7 @@ questions and proposes actions — all within the limits you set. Runs on Linux 
 - **[Interface](Интерфейс)** — what each tab does (with screenshots).
 - **[Auto-pricing](Автоцена)** — how the panel prices your servers.
 - **[Arbitrage](Арбитраж)** — renting other GPUs to mine.
-- **[Telegram & Pro](Telegram-и-Pro)** — notifications, Claude assistant, subscription, GitHub login.
+- **[Telegram & Pro](Telegram-и-Pro)** — notifications, Claude assistant, buying Pro.
 - **[FAQ](FAQ)** — common questions.
 
 > ⚠️ The panel spends your real balance (rentals, tests) autonomously, within the limits you set. Start with small amounts.
