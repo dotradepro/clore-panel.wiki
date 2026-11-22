@@ -2,11 +2,12 @@
 
 - [🏠 Home / Главная](Home)
 - [⚡ Установка / Install](Установка)
+- [🪟 Windows](Windows)
 - [🖥 Интерфейс / Interface](Интерфейс)
 - [💲 Автоцена / Auto-pricing](Автоцена)
 - [🔁 Арбитраж / Arbitrage](Арбитраж)
 - [🐳 Образ майнера / Miner image](Образ-майнера)
-- [🤖 Telegram и Pro](Telegram-и-Pro)
+- [🤖 Telegram, Claude и Pro](Telegram-и-Pro)
 - [❓ FAQ](FAQ)
 
 ---
